@@ -1,0 +1,246 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 32px;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  position: relative;
+}
+
+.container1{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  position: relative;
+  top:0;
+}
+
+.container2 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  position: relative;
+}
+
+.card1{
+  border-radius: 25px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+  top: 10px;
+}
+
+.card2{
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+  top: 10px;
+}
+
+.card3{
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+  top: 10px;
+}
+
+.card4{
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+  top: 10px;
+}
+
+.card5{
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+}
+
+.card6{
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+}
+
+.card7{
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+}
+
+.card8{
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  width: 220px;
+  padding: 20px 18px;
+  text-align: center;
+  position: relative;
+}
+
+.card1 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card2 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card3 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card4 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card5 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card6 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card7 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card8 img {
+  width: 200px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  object-fit: cover;
+  position: relative;
+}
+
+.card1 h4{
+  color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
+
+.card2 h4{
+  color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
+
+
+.card3 h4{
+  color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
+
+
+.card4 h4{
+color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
+
+
+.card5 h4{
+  color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
+
+
+.card6 h4{
+ color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
+
+.card7 h4{
+ color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
+
+.card8 h4{
+ color: white ;
+  position: absolute;
+  top:140px;
+  left:95px;
+  overflow: hidden;
+}
